@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano do Zero ao Rock</title>
+<style>
+/* Plano: uma coluna larga para ler na estante do piano; tinta azulada sobre papel frio; vermelho do feltro do piano como destaque; azul = mão direita, âmbar = mão esquerda. */
+:root{--bg:#F3F5F4;--surface:#FFFFFF;--ink:#1B2126;--muted:#56626B;--line:#D3D8DB;--accent:#A3262F;--rh:#1F6FB2;--lh:#B86200;--ok:#2B7A4B;
+--display:"Archivo","Helvetica Neue",Arial,sans-serif;--body:"Atkinson Hyperlegible","Helvetica Neue",Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14181B;--surface:#1D2327;--ink:#E9ECEE;--muted:#9BA6AE;--line:#343D44;--accent:#E3666E;--rh:#5AA9E6;--lh:#F0A04B;--ok:#5FBF8A}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14181B;--surface:#1D2327;--ink:#E9ECEE;--muted:#9BA6AE;--line:#343D44;--accent:#E3666E;--rh:#5AA9E6;--lh:#F0A04B;--ok:#5FBF8A}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#F3F5F4;background:var(--bg);color:#1B2126;color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.5;padding-bottom:96px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0 0 .8em}
+a{color:var(--rh)}
+button{font-family:var(--body);font-size:1rem;color:var(--ink);background:var(--surface);border:2px solid var(--ink);border-radius:8px;padding:.55em .9em;margin:0 8px 8px 0;cursor:pointer;-webkit-appearance:none}
+button:focus,a:focus{outline:3px solid var(--rh);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:3px solid var(--ink);padding:28px 0 18px;margin-bottom:22px}
+.top h1{font-size:2.3rem;font-weight:800;letter-spacing:-.01em}
+.top p{color:var(--muted);margin:.4em 0 0}
+.nav{margin-top:14px}
+.nav a{display:inline-block;margin:0 18px 6px 0;font-weight:700}
+</style>
+<header class="top"><div class="wrap">
+  <h1>Piano do Zero ao Rock</h1>
+  <p>Curso individual do Pedro. Fase 1, Módulo 1: Primeiro contato.</p>
+  <div class="nav"><a href="#licoes">Lições do módulo</a><a href="#mapa">Mapa do curso</a><a href="#rock">Suas músicas de rock</a></div>
+</div></header>
+
+<style>
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 22px}
+.box h2{font-size:1.15rem;margin-bottom:.5em}
+.box ul{margin:0;padding-left:1.2em}
+.box li{margin-bottom:.35em}
+</style>
+<div class="wrap">
+<section class="box">
+  <h2>Como usar</h2>
+  <ul>
+    <li>Apoie o iPad na estante do piano. Cada lição cabe em 20 minutos.</li>
+    <li>Repita a mesma lição por quantos dias quiser. Avance só quando cumprir os critérios do fim da lição.</li>
+    <li>Toque nas teclas da tela para ouvir a nota. Os botões Ouvir tocam o exemplo e mostram a tecla de cada nota.</li>
+    <li>Sem som? Confira o volume e a chave lateral de silencioso do iPad.</li>
+    <li>A página não ouve o seu piano. Uma vez por semana, grave 30 segundos das suas mãos e compare com a postura da lição 1.1.</li>
+  </ul>
+</section>
+
+<style>
+.ixs{margin:0 0 30px;padding:0;list-style:none}
+.ix{display:block;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--line);border-radius:8px;padding:10px 14px;margin-bottom:8px}
+.ix b{font-family:var(--display);margin-right:.5em}
+.ix .st{float:right;color:var(--muted);font-size:.85rem}
+.ix.done{border-left-color:var(--ok)}
+.ix.done .st{color:var(--ok);font-weight:700}
+.sec-h{font-size:1.5rem;font-weight:800;margin:0 0 12px}
+</style>
+<section id="licoes">
+  <h2 class="sec-h">Lições do Módulo 1</h2>
+  <ul class="ixs">
+    <li><a class="ix" data-lesson="1-1" href="#licao-1-1"><span class="st">a fazer</span><b>1.1</b>O teclado e a sua mão</a></li>
+    <li><a class="ix" data-lesson="1-2" href="#licao-1-2"><span class="st">a fazer</span><b>1.2</b>Cinco notas, cinco dedos</a></li>
+    <li><a class="ix" data-lesson="1-3" href="#licao-1-3"><span class="st">a fazer</span><b>1.3</b>Primeira música: Ode à Alegria</a></li>
+    <li><a class="ix" data-lesson="1-4" href="#licao-1-4"><span class="st">a fazer</span><b>1.4</b>Brilha, Brilha, Estrelinha</a></li>
+    <li><a class="ix" data-lesson="1-5" href="#licao-1-5"><span class="st">a fazer</span><b>1.5</b>A mão esquerda entra</a></li>
+  </ul>
+</section>
+
+<style>
+.lesson{border-top:3px solid var(--ink);padding:22px 0 14px;margin-bottom:18px}
+.lesson .num{font-family:var(--display);font-weight:800;color:var(--accent);font-size:1rem;letter-spacing:.04em}
+.lesson h2{font-size:1.8rem;font-weight:800;margin:.1em 0 .6em}
+.lesson h3{font-size:1.05rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin:1.3em 0 .5em}
+.steps{margin:0 0 1em;padding:0;list-style:none}
+.steps li{position:relative;padding:8px 0 8px 4.6em;border-bottom:1px solid var(--line)}
+.steps .min{position:absolute;left:0;top:8px;font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums;color:var(--accent)}
+.ready{margin:0 0 1em;padding-left:1.2em}
+.ready li{margin-bottom:.3em}
+.tip{border-left:4px solid var(--accent);padding:2px 0 2px 12px;color:var(--muted)}
+button.done{border-color:var(--ok);font-weight:700}
+button.done.is{background:var(--ok);color:#fff}
+.kbwrap{margin:10px 0 14px}
+.kb{position:relative;height:150px;display:-webkit-flex;display:flex;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.kb .w{-webkit-flex:1;flex:1;position:relative;background:#FBFBF7;border:1px solid #1B2126;border-radius:0 0 5px 5px;margin-right:-1px;cursor:pointer}
+.kb .b{position:absolute;top:0;height:60%;background:#1B2126;border-radius:0 0 4px 4px;z-index:2;cursor:pointer}
+.kb .nm{position:absolute;left:0;right:0;bottom:5px;text-align:center;font-size:.85rem;font-weight:700;line-height:1.1;color:#1B2126}
+.kb .nm small{display:block;color:#56626B;font-size:.9em}
+.kb .ctr{position:absolute;left:0;right:0;top:64%;text-align:center;font-size:.6rem;font-weight:700;color:#A3262F;line-height:1}
+.kb .fg{position:absolute;left:50%;bottom:44px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#1F6FB2;color:#fff;font-weight:700;font-size:.85rem;line-height:26px;text-align:center}
+.kb.lh .fg{background:#B86200}
+.kb .w.on{background:#BBD9F2}
+.kb.lh .w.on{background:#F6D3A6}
+.kb .b.on{background:#1F6FB2}
+.kb .w.tap{background:#E3E6E0}
+.kb.nonames .nm,.kb.nonames .ctr{visibility:hidden}
+.strip{margin:6px 0 10px;font-size:.92rem}
+.strip .lbl{font-weight:700;color:var(--muted);font-size:.85rem;margin:8px 0 4px}
+.bar{display:inline-block;white-space:nowrap;padding-right:5px;margin:0 6px 8px 0;border-right:2px solid var(--ink);vertical-align:top}
+.nt{display:inline-block;box-sizing:border-box;text-align:center;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:.2em 0;margin-right:2px}
+.nt b{display:block}
+.nt i{display:block;font-style:normal;font-size:.78em;color:var(--muted)}
+.nt.on{background:var(--rh);border-color:var(--rh);color:#fff}
+.nt.on i{color:#fff}
+.player.lh .nt.on{background:var(--lh);border-color:var(--lh)}
+.player{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 14px 6px;margin:0 0 16px}
+.player h4{font-family:var(--display);font-size:1.05rem;margin:0 0 4px}
+.player .hint{color:var(--muted);font-size:.85rem;margin:0 0 6px}
+.game{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;margin:0 0 16px}
+.game .ask{font-family:var(--display);font-weight:800;font-size:1.5rem;margin:4px 0}
+.game .fb{min-height:1.5em;color:var(--muted)}
+</style>
+
+<!-- 1.1 -->
+<article class="lesson" id="licao-1-1">
+  <div class="num">LIÇÃO 1.1</div>
+  <h2>O teclado e a sua mão</h2>
+  <h3>Por quê</h3>
+  <p>O piano parece ter 88 teclas diferentes, mas é um desenho de 12 teclas que se repete. Quem enxerga o desenho acha qualquer nota sem contar tecla por tecla.</p>
+  <p>As teclas pretas são o mapa. Elas vêm em grupos de 2 e de 3. <strong>O Dó é a tecla branca logo à esquerda do grupo de 2 pretas.</strong> O Fá é a branca logo à esquerda do grupo de 3. As sete brancas se chamam Dó, Ré, Mi, Fá, Sol, Lá, Si, e depois recomeçam.</p>
+  <p>Nas cifras, cada nota vira uma letra: C, D, E, F, G, A, B. O Lá é o A. As letras aparecem embaixo do nome em cada tecla da tela.</p>
+  <p>O <strong>Dó central</strong> é o quarto Dó contando da esquerda num piano de 88 teclas. Ele é o seu ponto de referência no curso inteiro.</p>
+  <div class="kbwrap"><div class="kb" data-from="48" data-to="71"></div></div>
+  <h3>Postura</h3>
+  <ul class="ready">
+    <li>Sente na metade da frente do banco, com o umbigo de frente para o Dó central.</li>
+    <li>Ajuste a altura até o antebraço ficar paralelo ao chão.</li>
+    <li>Dedos curvos, como se segurasse uma bola pequena. O pulso fica reto, nem caído nem levantado.</li>
+    <li>Ombros soltos. Se subirem, pare e solte.</li>
+  </ul>
+  <p>Os dedos têm número, igual nas duas mãos: polegar 1, indicador 2, médio 3, anelar 4, mindinho 5.</p>
+  <h3>Roteiro de 20 minutos</h3>
+  <ol class="steps">
+    <li><span class="min">3 min</span>Ajuste banco e postura. Apoie as duas mãos nas teclas sem tocar e confira os quatro pontos acima.</li>
+    <li><span class="min">4 min</span>Passe a mão por todo o teclado achando os grupos de 2 e de 3 teclas pretas, da esquerda para a direita.</li>
+    <li><span class="min">4 min</span>Toque todos os Dós do piano com o dedo 2 da mão direita, do grave ao agudo, falando Dó em voz alta. Pare no Dó central e memorize onde ele fica.</li>
+    <li><span class="min">4 min</span>Faça o mesmo com o Fá. Depois alterne: um Dó, um Fá.</li>
+    <li><span class="min">5 min</span>Faça o treino abaixo na tela. Depois repita no piano: fale uma nota e toque.</li>
+  </ol>
+  <div class="game" id="game">
+    <strong>Treino: ache a nota</strong>
+    <div class="ask" id="gameAsk">Toque em Começar</div>
+    <div class="fb" id="gameFb">Os nomes somem das teclas durante o treino.</div>
+    <div class="kbwrap"><div class="kb" id="gameKb" data-from="48" data-to="71"></div></div>
+    <button type="button" id="gameBtn">Começar</button>
+    <span id="gameScore"></span>
+  </div>
+  <h3>Pode avançar quando</h3>
+  <ul class="ready">
+    <li>Acha qualquer Dó e qualquer Fá em menos de 2 segundos.</li>
+    <li>Diz o nome das sete teclas brancas a partir de qualquer Dó.</li>
+    <li>Faz 10 acertos seguidos no treino da tela.</li>
+  </ul>
+  <button type="button" class="done" data-lesson="1-1">Marcar lição como concluída</button>
+</article>
+
+<!-- 1.2 -->
+<article class="lesson" id="licao-1-2">
+  <div class="num">LIÇÃO 1.2</div>
+  <h2>Cinco notas, cinco dedos</h2>
+  <h3>Por quê</h3>
+  <p>Na <strong>posição de Dó</strong>, cada dedo cuida de uma tecla: polegar no Dó central, mindinho no Sol. Como nenhum dedo muda de lugar, você toca sem olhar para a mão. Quase toda melodia de iniciante parte daqui.</p>
+  <p>A segunda ideia é o <strong>pulso</strong>. Música anda sobre batidas regulares, como passos. O metrônomo marca essas batidas. A 60 bpm, cada batida dura um segundo. Tocar junto com a batida vale mais que tocar rápido.</p>
+  <div class="kbwrap"><div class="kb" data-from="60" data-to="71" data-fingers="60:1,62:2,64:3,65:4,67:5"></div></div>
+  <p class="tip">A tecla afunda com o peso do dedo, sem apertar. Os dedos que não estão tocando ficam encostados nas próprias teclas.</p>
+  <h3>Roteiro de 20 minutos</h3>
+  <ol class="steps">
+    <li><span class="min">2 min</span>Postura e mão direita na posição de Dó.</li>
+    <li><span class="min">5 min</span>Escadinha sem metrônomo, falando o nome de cada nota.</li>
+    <li><span class="min">5 min</span>Escadinha com o metrônomo a 60, uma nota por batida. A última nota dura quatro batidas.</li>
+    <li><span class="min">5 min</span>Pulos: Dó, Mi, Sol, Mi, Dó. Mesmo andamento.</li>
+    <li><span class="min">3 min</span>Escadinha de novo, olhando para a tela e não para a mão.</li>
+  </ol>
+  <div class="player" data-song="escada"></div>
+  <div class="player" data-song="pulos"></div>
+  <h3>Pode avançar quando</h3>
+  <ul class="ready">
+    <li>Toca a escadinha a 60 bpm três vezes seguidas sem erro.</li>
+    <li>Faz isso sem olhar para a mão.</li>
+  </ul>
+  <button type="button" class="done" data-lesson="1-2">Marcar lição como concluída</button>
+</article>
+
+<!-- 1.3 -->
+<article class="lesson" id="licao-1-3">
+  <div class="num">LIÇÃO 1.3</div>
+  <h2>Primeira música: Ode à Alegria</h2>
+  <h3>Por quê</h3>
+  <p>Até aqui toda nota durou uma batida. Agora as notas ganham <strong>duração</strong>. A que dura uma batida se chama semínima. A que dura duas se chama mínima, e você segura a tecla contando um, dois.</p>
+  <p>As batidas se agrupam em <strong>compassos</strong>. Nesta música cada compasso tem quatro batidas, e você conta 1, 2, 3, 4 e recomeça. Na tira abaixo, cada bloco fechado por uma linha grossa é um compasso, e o quadro largo é a nota de duas batidas.</p>
+  <p>O tema é de Beethoven (Nona Sinfonia, 1824) e usa só as cinco notas da posição de Dó. O ritmo do fim de cada frase está simplificado.</p>
+  <div class="player" data-song="ode"></div>
+  <h3>Roteiro de 20 minutos</h3>
+  <ol class="steps">
+    <li><span class="min">3 min</span>Aquecimento: escadinha da lição 1.2 a 60.</li>
+    <li><span class="min">4 min</span>Ouça o exemplo duas vezes batendo palmas em cada batida e contando 1, 2, 3, 4.</li>
+    <li><span class="min">5 min</span>Frase 1, devagar e sem metrônomo. Fale o nome das notas.</li>
+    <li><span class="min">5 min</span>Frase 2. Ela é igual à primeira até o último compasso.</li>
+    <li><span class="min">3 min</span>As duas frases seguidas com o metrônomo a 60.</li>
+  </ol>
+  <p class="tip">Errou? Não volte ao início. Repita só o compasso do erro quatro vezes e depois emende com o anterior.</p>
+  <h3>Pode avançar quando</h3>
+  <ul class="ready">
+    <li>Toca as duas frases a 60 bpm sem parar.</li>
+    <li>Segura as mínimas por duas batidas inteiras.</li>
+  </ul>
+  <button type="button" class="done" data-lesson="1-3">Marcar lição como concluída</button>
+</article>
+
+<!-- 1.4 -->
+<article class="lesson" id="licao-1-4">
+  <div class="num">LIÇÃO 1.4</div>
+  <h2>Brilha, Brilha, Estrelinha</h2>
+  <h3>Por quê</h3>
+  <p>Esta melodia usa seis notas e você só tem cinco dedos na posição. Falta o Lá. A solução é a <strong>extensão</strong>: o dedo 5 sai do Sol, estica uma tecla para a direita, toca o Lá e volta. É o primeiro passo para a mão deixar de ficar parada.</p>
+  <p>A música também tem <strong>forma</strong>: parte A, parte B, e a parte A de novo. Aprender em partes é o método que você vai usar em toda música do curso, inclusive nas de rock.</p>
+  <p>A melodia é francesa e foi publicada em 1761. Existem outros dedilhados para ela. Este é o mais simples para começar.</p>
+  <div class="player" data-song="brilha"></div>
+  <h3>Roteiro de 20 minutos</h3>
+  <ol class="steps">
+    <li><span class="min">2 min</span>Aquecimento: escadinha a 60.</li>
+    <li><span class="min">3 min</span>Só a extensão: Sol, Lá, Sol com o dedo 5, dez vezes. A mão não gira, só o mindinho abre.</li>
+    <li><span class="min">5 min</span>Parte A, devagar.</li>
+    <li><span class="min">4 min</span>Parte B. São dois compassos que se repetem.</li>
+    <li><span class="min">6 min</span>Música inteira com o metrônomo a 60: A, B, A.</li>
+  </ol>
+  <h3>Pode avançar quando</h3>
+  <ul class="ready">
+    <li>Toca a música inteira a 60 bpm sem parar.</li>
+    <li>A extensão para o Lá sai sem olhar para a mão.</li>
+  </ul>
+  <button type="button" class="done" data-lesson="1-4">Marcar lição como concluída</button>
+</article>
+
+<!-- 1.5 -->
+<article class="lesson" id="licao-1-5">
+  <div class="num">LIÇÃO 1.5</div>
+  <h2>A mão esquerda entra</h2>
+  <h3>Por quê</h3>
+  <p>No piano, a mão esquerda costuma fazer a base grave. No rock ela carrega os riffs e o peso da guitarra e do baixo. Treinar a esquerda desde o começo evita a mão fraca que trava muita gente mais tarde.</p>
+  <p>A numeração dos dedos é espelhada. Na posição de Dó da mão esquerda, o <strong>mindinho (5) fica no Dó</strong> e o polegar (1) no Sol. Use o Dó que fica uma oitava abaixo do Dó central, ou seja, o primeiro Dó à esquerda dele.</p>
+  <div class="kbwrap"><div class="kb lh" data-from="48" data-to="64" data-fingers="48:5,50:4,52:3,53:2,55:1"></div></div>
+  <h3>Roteiro de 20 minutos</h3>
+  <ol class="steps">
+    <li><span class="min">3 min</span>Ache a posição e toque a escadinha da esquerda sem metrônomo, falando as notas.</li>
+    <li><span class="min">5 min</span>Escadinha da esquerda com o metrônomo a 60.</li>
+    <li><span class="min">5 min</span>Frase 1 da Ode à Alegria com a mão esquerda.</li>
+    <li><span class="min">4 min</span>Pergunta e resposta: a direita toca a escadinha, a esquerda repete logo depois. Uma mão de cada vez.</li>
+    <li><span class="min">3 min</span>Livre: toque com a direita a música do módulo de que mais gostou.</li>
+  </ol>
+  <div class="player lh" data-song="escadaLH"></div>
+  <div class="player lh" data-song="odeLH"></div>
+  <h3>Pode avançar quando</h3>
+  <ul class="ready">
+    <li>Toca a escadinha da esquerda a 60 bpm sem olhar para a mão.</li>
+    <li>Toca a frase 1 da Ode à Alegria com a esquerda sem parar.</li>
+  </ul>
+  <p class="tip">Fim do Módulo 1. Conte no chat como foi cada lição e o que travou. O Módulo 2 (ritmo e leitura na pauta) sai ajustado ao seu ritmo.</p>
+  <button type="button" class="done" data-lesson="1-5">Marcar lição como concluída</button>
+</article>
+
+<style>
+.phase{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:0 0 14px}
+.phase .ph{font-family:var(--display);font-weight:800;color:var(--accent);font-size:.9rem;letter-spacing:.05em}
+.phase h3{font-size:1.3rem;font-weight:800;margin:.1em 0 .1em}
+.phase .est{color:var(--muted);font-size:.9rem;margin-bottom:.6em}
+.phase ol{margin:0 0 .7em;padding-left:0;list-style:none}
+.phase ol li{padding:5px 0;border-bottom:1px solid var(--line)}
+.phase ol b{font-family:var(--display);margin-right:.5em}
+.now{display:inline-block;background:var(--ok);color:#fff;font-size:.72rem;font-weight:700;border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle}
+.rep{font-size:.92rem;margin:0}
+.rep strong{color:var(--muted)}
+.tblwrap{overflow-x:auto;margin-bottom:14px}
+table{border-collapse:collapse;width:100%;font-size:.92rem;background:var(--surface)}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border:1px solid var(--line)}
+th{font-family:var(--display)}
+.note{color:var(--muted);font-size:.9rem}
+</style>
+<section id="mapa" class="lesson">
+  <h2>Mapa do curso</h2>
+  <p>Formato: piano solo, com a melodia na mão direita e a base na esquerda. Tocar junto com a gravação original entra como treino a partir da Fase 3. As durações são estimativas para 20 minutos por dia. Como o roteiro é livre, elas servem de referência, não de prazo.</p>
+
+  <div class="phase">
+    <div class="ph">FASE 1</div>
+    <h3>Fundamentos</h3>
+    <div class="est">Estimativa: 2 a 3 meses</div>
+    <ol>
+      <li><b>M1</b>Primeiro contato: teclado, posição de Dó, primeiras melodias <span class="now">você está aqui</span></li>
+      <li><b>M2</b>Ritmo e leitura: pauta, clave de sol, figuras e pausas, compassos de 4 e de 3</li>
+      <li><b>M3</b>Mão esquerda e clave de fá: melodias no grave, melodias divididas entre as mãos</li>
+      <li><b>M4</b>Mãos juntas: melodia na direita com notas longas na esquerda</li>
+    </ol>
+    <p class="rep"><strong>Repertório:</strong> Ode à Alegria, Brilha Brilha Estrelinha, cantigas infantis, Jingle Bells.</p>
+  </div>
+
+  <div class="phase">
+    <div class="ph">FASE 2</div>
+    <h3>Acordes e cifras</h3>
+    <div class="est">Estimativa: 4 a 6 meses</div>
+    <ol>
+      <li><b>M5</b>Acordes maiores e menores, leitura de cifra</li>
+      <li><b>M6</b>Padrões de acompanhamento: acorde em bloco, acorde quebrado, baixo e acorde</li>
+      <li><b>M7</b>Escalas e tons de Dó, Sol, Fá e Lá menor. Entram as teclas pretas</li>
+      <li><b>M8</b>Pedal de sustentação e inversões de acordes</li>
+    </ol>
+    <p class="rep"><strong>Repertório:</strong> cantigas com acompanhamento montado por você, canções de quatro acordes, primeiro refrão de rock em versão simples.</p>
+  </div>
+
+  <div class="phase">
+    <div class="ph">FASE 3</div>
+    <h3>Repertório e independência das mãos</h3>
+    <div class="est">Estimativa: 6 a 9 meses</div>
+    <ol>
+      <li><b>M9</b>Colcheias, síncopes e levadas de pop e rock</li>
+      <li><b>M10</b>Arpejos e mão esquerda em movimento</li>
+      <li><b>M11</b>Tons com mais sustenidos e bemóis, dinâmica (forte e fraco)</li>
+      <li><b>M12</b>Músicas completas e treino junto com a gravação original</li>
+    </ol>
+    <p class="rep"><strong>Repertório:</strong> as baladas da sua lista, completas.</p>
+  </div>
+
+  <div class="phase">
+    <div class="ph">FASE 4</div>
+    <h3>Arranjos de rock</h3>
+    <div class="est">Estimativa: 6 a 12 meses</div>
+    <ol>
+      <li><b>M13</b>Power chords e oitavas na mão esquerda</li>
+      <li><b>M14</b>Riffs de guitarra adaptados ao piano</li>
+      <li><b>M15</b>Como montar um arranjo: melodia, base e bateria em duas mãos</li>
+      <li><b>M16</b>Projetos: seus arranjos das músicas pesadas</li>
+    </ol>
+    <p class="rep"><strong>Repertório:</strong> as músicas pesadas da sua lista.</p>
+  </div>
+</section>
+
+<section id="rock" class="lesson">
+  <h2>Suas músicas de rock no caminho</h2>
+  <div class="tblwrap">
+  <table>
+    <thead><tr><th>Música</th><th>Quando</th><th>O que ela exige</th></tr></thead>
+    <tbody>
+      <tr><td>So Far Away<br><span class="note">Avenged Sevenfold</span></td><td>Refrão na Fase 2, completa na Fase 3</td><td>Balada. Acordes, acompanhamento quebrado e melodia cantada na direita.</td></tr>
+      <tr><td>Seize the Day<br><span class="note">Avenged Sevenfold</span></td><td>Fase 3</td><td>Balada com piano na gravação. Inversões e pedal.</td></tr>
+      <tr><td>Interstate Love Song<br><span class="note">Stone Temple Pilots</span></td><td>Fim da Fase 3</td><td>Levada com síncopes e acordes além dos básicos.</td></tr>
+      <tr><td>Man in the Box<br><span class="note">Alice in Chains</span></td><td>Começo da Fase 4</td><td>Riff grave e repetitivo. Oitavas e power chords na esquerda.</td></tr>
+      <tr><td>Buried Alive<br><span class="note">Avenged Sevenfold</span></td><td>Fase 4</td><td>Começo dedilhado em arpejos e final rápido e pesado.</td></tr>
+      <tr><td>M.I.A.<br><span class="note">Avenged Sevenfold</span></td><td>Projeto final</td><td>Longa e rápida. Pede resistência e uma versão reduzida.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note">Melodias em domínio público aparecem aqui nota por nota. Para músicas com direitos autorais, como as de rock, o curso ensina a técnica e o passo a passo do arranjo, e as notas vêm de uma partitura ou cifra licenciada que você escolhe.</p>
+</section>
+</div>
+
+<style>
+.metro{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);z-index:10;padding:10px 0}
+.metro .in{max-width:46rem;margin:0 auto;padding:0 20px;white-space:nowrap;overflow-x:auto}
+.metro .t{font-family:var(--display);font-weight:800;margin-right:10px}
+.metro button{margin:0 6px 0 0;padding:.4em .8em;background:transparent;color:var(--bg);border-color:var(--bg)}
+.metro button.go{background:var(--bg);color:var(--ink);font-weight:700}
+.metro .bpm{display:inline-block;min-width:4.6em;text-align:center;font-family:var(--display);font-weight:800;font-variant-numeric:tabular-nums}
+.metro .dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--bg);margin-left:6px;vertical-align:middle}
+.metro .dot.on{background:var(--bg)}
+</style>
+<div class="metro"><div class="in">
+  <span class="t">Metrônomo</span>
+  <button type="button" id="mMinus" aria-label="Diminuir 5 bpm">−5</button>
+  <span class="bpm"><span id="mBpm">60</span> bpm</span>
+  <button type="button" id="mPlus" aria-label="Aumentar 5 bpm">+5</button>
+  <button type="button" id="mGo" class="go">Iniciar</button>
+  <span id="mDots"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></span>
+</div></div>
+
+<script>
+(function(){
+'use strict';
+var NAMES=['Dó','','Ré','','Mi','Fá','','Sol','','Lá','','Si'];
+var LETTERS=['C','','D','','E','F','','G','','A','','B'];
+
+// ---------- dados das músicas: [nota MIDI, batidas, dedo] ----------
+var SONGS={
+  escada:{title:'Escadinha',hand:'rh',from:60,to:71,lines:[
+    {label:'',notes:[[60,1,1],[62,1,2],[64,1,3],[65,1,4],[67,1,5],[65,1,4],[64,1,3],[62,1,2],[60,4,1]]}]},
+  pulos:{title:'Pulos',hand:'rh',from:60,to:71,lines:[
+    {label:'',notes:[[60,1,1],[64,1,3],[67,1,5],[64,1,3],[60,4,1]]}]},
+  ode:{title:'Ode à Alegria',hand:'rh',from:60,to:71,lines:[
+    {label:'Frase 1',notes:[[64,1,3],[64,1,3],[65,1,4],[67,1,5],[67,1,5],[65,1,4],[64,1,3],[62,1,2],[60,1,1],[60,1,1],[62,1,2],[64,1,3],[64,1,3],[62,1,2],[62,2,2]]},
+    {label:'Frase 2',notes:[[64,1,3],[64,1,3],[65,1,4],[67,1,5],[67,1,5],[65,1,4],[64,1,3],[62,1,2],[60,1,1],[60,1,1],[62,1,2],[64,1,3],[62,1,2],[60,1,1],[60,2,1]]}]},
+  brilha:{title:'Brilha, Brilha, Estrelinha',hand:'rh',from:60,to:71,lines:[
+    {label:'Parte A',notes:[[60,1,1],[60,1,1],[67,1,5],[67,1,5],[69,1,5],[69,1,5],[67,2,5],[65,1,4],[65,1,4],[64,1,3],[64,1,3],[62,1,2],[62,1,2],[60,2,1]]},
+    {label:'Parte B',notes:[[67,1,5],[67,1,5],[65,1,4],[65,1,4],[64,1,3],[64,1,3],[62,2,2],[67,1,5],[67,1,5],[65,1,4],[65,1,4],[64,1,3],[64,1,3],[62,2,2]]},
+    {label:'Parte A de novo',notes:[[60,1,1],[60,1,1],[67,1,5],[67,1,5],[69,1,5],[69,1,5],[67,2,5],[65,1,4],[65,1,4],[64,1,3],[64,1,3],[62,1,2],[62,1,2],[60,2,1]]}]},
+  escadaLH:{title:'Escadinha da mão esquerda',hand:'lh',from:48,to:64,lines:[
+    {label:'',notes:[[48,1,5],[50,1,4],[52,1,3],[53,1,2],[55,1,1],[53,1,2],[52,1,3],[50,1,4],[48,4,5]]}]},
+  odeLH:{title:'Ode à Alegria, frase 1, mão esquerda',hand:'lh',from:48,to:64,lines:[
+    {label:'',notes:[[52,1,3],[52,1,3],[53,1,2],[55,1,1],[55,1,1],[53,1,2],[52,1,3],[50,1,4],[48,1,5],[48,1,5],[50,1,4],[52,1,3],[52,1,3],[50,1,4],[50,2,4]]}]}
+};
+
+// ---------- áudio ----------
+var ctx=null,unlocked=false;
+function getCtx(){
+  if(!ctx){var AC=window.AudioContext||window.webkitAudioContext;if(!AC){return null;}try{ctx=new AC();}catch(e){return null;}}
+  if(ctx.state==='suspended'&&ctx.resume){try{ctx.resume();}catch(e2){}}
+  if(!unlocked){
+    // Safari antigo só libera o som se algo tocar dentro do toque do dedo
+    try{var sb=ctx.createBuffer(1,1,22050),ss=ctx.createBufferSource();ss.buffer=sb;ss.connect(ctx.destination);if(ss.start){ss.start(0);}else{ss.noteOn(0);}unlocked=true;}catch(e3){}
+  }
+  return ctx;
+}
+function mkGain(c){return c.createGain?c.createGain():c.createGainNode();}
+function tone(c,midi,when,dur,dest){
+  var f=440*Math.pow(2,(midi-69)/12),g=mkGain(c),o1=c.createOscillator(),o2=c.createOscillator(),g2=mkGain(c);
+  var end=when+Math.max(dur,0.5)+0.25;
+  o1.type='triangle';o2.type='sine';o1.frequency.value=f;o2.frequency.value=f*2;g2.gain.value=0.2;
+  g.gain.setValueAtTime(0.0001,when);g.gain.linearRampToValueAtTime(0.45,when+0.012);g.gain.exponentialRampToValueAtTime(0.0001,end);
+  o1.connect(g);o2.connect(g2);g2.connect(g);g.connect(dest);
+  o1.start(when);o2.start(when);o1.stop(end+0.05);o2.stop(end+0.05);
+}
+function click(c,when,strong,dest,vol){
+  var o=c.createOscillator(),g=mkGain(c);
+  o.type='square';o.frequency.value=strong?1500:1000;
+  g.gain.setValueAtTime(vol,when);g.gain.exponentialRampToValueAtTime(0.0001,when+0.04);
+  o.connect(g);g.connect(dest);o.start(when);o.stop(when+0.06);
+}
+function isWhite(m){return NAMES[m%12]!=='';}
+
+// ---------- teclado ----------
+function buildKb(el){
+  var from=+el.getAttribute('data-from'),to=+el.getAttribute('data-to'),whites=[],i,m,k,w,idx,html,fmap={},fs=el.getAttribute('data-fingers');
+  if(fs){var parts=fs.split(',');for(i=0;i<parts.length;i++){var p=parts[i].split(':');fmap[p[0]]=p[1];}}
+  for(m=from;m<=to;m++){if(isWhite(m)){whites.push(m);}}
+  w=100/whites.length;el._keys={};
+  for(i=0;i<whites.length;i++){
+    m=whites[i];k=document.createElement('div');k.className='w';k.setAttribute('data-midi',m);
+    html='<span class="nm">'+NAMES[m%12]+'<small>'+LETTERS[m%12]+'</small></span>';
+    if(m===60){html+='<span class="ctr">central</span>';}
+    if(fmap[m]){html+='<span class="fg">'+fmap[m]+'</span>';}
+    k.innerHTML=html;el.appendChild(k);el._keys[m]=k;
+  }
+  for(m=from;m<=to;m++){
+    if(!isWhite(m)){
+      idx=0;for(i=0;i<whites.length;i++){if(whites[i]<m){idx++;}}
+      k=document.createElement('div');k.className='b';k.setAttribute('data-midi',m);
+      k.style.left=(idx*w-w*0.3)+'%';k.style.width=(w*0.6)+'%';el.appendChild(k);el._keys[m]=k;
+    }
+  }
+  el.addEventListener('click',function(e){
+    var t=e.target;while(t&&t!==el&&!t.getAttribute('data-midi')){t=t.parentNode;}
+    if(!t||t===el){return;}
+    var midi=+t.getAttribute('data-midi'),c=getCtx();
+    if(c){tone(c,midi,c.currentTime+0.01,0.8,c.destination);}
+    t.className+=' tap';setTimeout(function(){t.className=t.className.replace(' tap','');},180);
+    if(el._onKey){el._onKey(midi);}
+  },false);
+}
+function setKey(kb,midi,on,finger){
+  var k=kb._keys[midi],old;if(!k){return;}
+  old=k.querySelector('.fg.tmp');if(old){k.removeChild(old);}
+  if(on){
+    if(k.className.indexOf(' on')<0){k.className+=' on';}
+    if(finger){var s=document.createElement('span');s.className='fg tmp';s.appendChild(document.createTextNode(finger));k.appendChild(s);}
+  }else{k.className=k.className.replace(' on','');}
+}
+
+// ---------- tocador de exemplos ----------
+var current=null;
+function stopCurrent(){
+  if(!current){return;}
+  var i;for(i=0;i<current.timers.length;i++){clearTimeout(current.timers[i]);}
+  if(current.bus){try{current.bus.gain.value=0;current.bus.disconnect();}catch(e){}}
+  current.clear();current=null;
+}
+function buildPlayer(el){
+  var song=SONGS[el.getAttribute('data-song')],chips=[],flat=[],li,ni,line,bar,beats,n,chip,strip,kb,kbw,lbl,h,hint;
+  h=document.createElement('h4');h.appendChild(document.createTextNode(song.title));el.appendChild(h);
+  hint=document.createElement('p');hint.className='hint';
+  hint.appendChild(document.createTextNode((song.hand==='lh'?'Mão esquerda. ':'Mão direita. ')+'Em cada quadro: a nota e, embaixo, o dedo. Quadro largo dura mais batidas.'));
+  el.appendChild(hint);
+  strip=document.createElement('div');strip.className='strip';
+  for(li=0;li<song.lines.length;li++){
+    line=song.lines[li];
+    if(line.label){lbl=document.createElement('div');lbl.className='lbl';lbl.appendChild(document.createTextNode(line.label));strip.appendChild(lbl);}
+    bar=null;beats=0;
+    for(ni=0;ni<line.notes.length;ni++){
+      n=line.notes[ni];
+      if(!bar||beats>=4){bar=document.createElement('span');bar.className='bar';strip.appendChild(bar);beats=0;}
+      chip=document.createElement('span');chip.className='nt';chip.style.width=(n[1]*2.5)+'em';
+      chip.innerHTML='<b>'+NAMES[n[0]%12]+'</b><i>'+n[2]+'</i>';
+      bar.appendChild(chip);beats+=n[1];chips.push(chip);flat.push(n);
+    }
+  }
+  el.appendChild(strip);
+  kbw=document.createElement('div');kbw.className='kbwrap';
+  kb=document.createElement('div');kb.className='kb'+(song.hand==='lh'?' lh':'');
+  kb.setAttribute('data-from',song.from);kb.setAttribute('data-to',song.to);
+  kbw.appendChild(kb);el.appendChild(kbw);buildKb(kb);
+
+  function clearAll(){var i;for(i=0;i<chips.length;i++){chips[i].className='nt';setKey(kb,flat[i][0],false);}}
+  function play(bpm){
+    stopCurrent();
+    var c=getCtx(),spb=60/bpm,lead=4,t=0,i,total=0,bus=null,start,state={timers:[],bus:null,clear:clearAll};
+    for(i=0;i<flat.length;i++){total+=flat[i][1];}
+    if(c){bus=mkGain(c);bus.gain.value=1;bus.connect(c.destination);state.bus=bus;start=c.currentTime+0.15;
+      for(i=0;i<lead+total;i++){click(c,start+i*spb,i%4===0,bus,i<lead?0.25:0.08);}
+    }
+    function on(i,ms,dur){
+      state.timers.push(setTimeout(function(){chips[i].className='nt on';setKey(kb,flat[i][0],true,String(flat[i][2]));},ms));
+      state.timers.push(setTimeout(function(){chips[i].className='nt';setKey(kb,flat[i][0],false);},ms+dur-90));
+    }
+    for(i=0;i<flat.length;i++){
+      if(c){tone(c,flat[i][0],start+(lead+t)*spb,flat[i][1]*spb,bus);}
+      on(i,150+(lead+t)*spb*1000,flat[i][1]*spb*1000);
+      t+=flat[i][1];
+    }
+    state.timers.push(setTimeout(function(){if(current===state){stopCurrent();}},150+(lead+total)*spb*1000+600));
+    current=state;
+  }
+  function btn(label,fn){var b=document.createElement('button');b.type='button';b.appendChild(document.createTextNode(label));b.addEventListener('click',fn,false);el.appendChild(b);}
+  btn('Ouvir devagar (60)',function(){play(60);});
+  btn('Ouvir mais rápido (90)',function(){play(90);});
+  btn('Parar',function(){stopCurrent();});
+}
+
+// ---------- treino: ache a nota ----------
+function setupGame(){
+  var kb=document.getElementById('gameKb'),ask=document.getElementById('gameAsk'),fb=document.getElementById('gameFb'),
+      btn=document.getElementById('gameBtn'),sc=document.getElementById('gameScore'),target=-1,streak=0,best=0,running=false,pcs=[0,2,4,5,7,9,11];
+  function next(){var p;do{p=pcs[Math.floor(Math.random()*pcs.length)];}while(p===target);target=p;ask.innerHTML='Toque um: '+NAMES[p];}
+  function score(){sc.innerHTML='Acertos seguidos: '+streak+' (melhor: '+best+')';}
+  btn.addEventListener('click',function(){
+    getCtx();running=!running;
+    if(running){kb.className='kb nonames';streak=0;btn.innerHTML='Parar treino';fb.innerHTML='';next();score();}
+    else{kb.className='kb';btn.innerHTML='Começar';ask.innerHTML='Toque em Começar';fb.innerHTML='Os nomes somem das teclas durante o treino.';target=-1;}
+  },false);
+  kb._onKey=function(m){
+    if(!running){return;}
+    if(!isWhite(m)){fb.innerHTML='Essa é uma tecla preta. Procure entre as brancas.';streak=0;score();return;}
+    if(m%12===target){streak++;if(streak>best){best=streak;}fb.innerHTML='Isso. Era o '+NAMES[m%12]+'.';next();}
+    else{fb.innerHTML='Essa é o '+NAMES[m%12]+'. Tente de novo.';streak=0;}
+    score();
+  };
+}
+
+// ---------- metrônomo ----------
+function setupMetro(){
+  var bpm=60,on=false,timer=null,nextT=0,beat=0,go=document.getElementById('mGo'),lab=document.getElementById('mBpm'),
+      dots=document.getElementById('mDots').children;
+  function show(b){var i;for(i=0;i<dots.length;i++){dots[i].className='dot'+(i===b?' on':'');}}
+  function tick(){
+    var c=ctx;if(!c){return;}
+    while(nextT<c.currentTime+0.12){
+      click(c,nextT,beat===0,c.destination,0.3);
+      (function(b,delay){setTimeout(function(){if(on){show(b);}},Math.max(0,delay));})(beat,(nextT-c.currentTime)*1000);
+      nextT+=60/bpm;beat=(beat+1)%4;
+    }
+  }
+  function setBpm(v){bpm=Math.max(40,Math.min(200,v));lab.innerHTML=bpm;}
+  document.getElementById('mMinus').addEventListener('click',function(){setBpm(bpm-5);},false);
+  document.getElementById('mPlus').addEventListener('click',function(){setBpm(bpm+5);},false);
+  go.addEventListener('click',function(){
+    var c=getCtx();
+    if(!c){go.innerHTML='Sem áudio neste navegador';return;}
+    on=!on;
+    if(on){beat=0;nextT=c.currentTime+0.1;timer=setInterval(tick,25);go.innerHTML='Parar';}
+    else{clearInterval(timer);show(-1);go.innerHTML='Iniciar';}
+  },false);
+}
+
+// ---------- progresso (fica só neste aparelho) ----------
+function setupProgress(){
+  var KEY='piano-zero-rock-progresso',data={},btns=document.querySelectorAll('button.done'),ixs=document.querySelectorAll('a.ix'),i;
+  try{data=JSON.parse(window.localStorage.getItem(KEY)||'{}')||{};}catch(e){data={};}
+  function paint(){
+    var j,id;
+    for(j=0;j<btns.length;j++){id=btns[j].getAttribute('data-lesson');btns[j].className='done'+(data[id]?' is':'');btns[j].innerHTML=data[id]?'Concluída. Tocar para desmarcar':'Marcar lição como concluída';}
+    for(j=0;j<ixs.length;j++){id=ixs[j].getAttribute('data-lesson');ixs[j].className='ix'+(data[id]?' done':'');ixs[j].querySelector('.st').innerHTML=data[id]?'concluída':'a fazer';}
+  }
+  function bind(b){b.addEventListener('click',function(){var id=b.getAttribute('data-lesson');data[id]=!data[id];try{window.localStorage.setItem(KEY,JSON.stringify(data));}catch(e){}paint();},false);}
+  for(i=0;i<btns.length;i++){bind(btns[i]);}
+  paint();
+}
+
+// ---------- início ----------
+var kbs=document.querySelectorAll('.kb'),ps=document.querySelectorAll('.player'),i;
+for(i=0;i<kbs.length;i++){buildKb(kbs[i]);}
+for(i=0;i<ps.length;i++){buildPlayer(ps[i]);}
+setupGame();setupMetro();setupProgress();
+})();
+</script>
+</body>
+</html>
